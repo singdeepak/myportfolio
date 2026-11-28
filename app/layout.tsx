@@ -14,9 +14,25 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  ),
   title: "Deepak Singh | Independent Web Developer",
   description:
     "I design and build thoughtful digital experiences, websites, and web applications for ambitious businesses.",
+  openGraph: {
+    title: "Deepak Singh | Independent Web Developer",
+    description:
+      "I design and build thoughtful digital experiences, websites, and web applications for ambitious businesses.",
+    images: [
+      {
+        url: "/professional-headshot.png",
+        width: 1254,
+        height: 1254,
+        alt: "Deepak Singh",
+      },
+    ],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

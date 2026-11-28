@@ -1,6 +1,7 @@
 
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import GitHubActivity from "../components/sections/GitHubActivity";
 
@@ -333,49 +334,45 @@ export default function Home() {
           </div>
 
           {/* HERO VISUAL */}
-          <div className="relative mx-auto w-full max-w-md">
+          <div className="relative mx-auto w-full max-w-[440px]">
+            <div className="absolute -right-8 -top-8 h-28 w-28 rounded-full border border-blue-500/20" />
+            <div className="absolute -bottom-5 -left-5 h-32 w-32 rounded-full bg-blue-600/10 blur-2xl" />
 
-            <div className="absolute -inset-5 rounded-[35px] bg-blue-500/10 blur-2xl" />
-
-            <div className="relative rounded-[28px] border border-zinc-200 bg-zinc-50 p-5 shadow-2xl shadow-zinc-900/5 dark:border-white/10 dark:bg-[#111114] dark:shadow-black/20 sm:p-7">
-
-              <div className="flex items-center justify-between border-b border-zinc-200 pb-5 dark:border-white/10">
-                <span className="text-sm font-semibold">Digital Experience</span>
-                <span className="text-xs text-zinc-500">01 / 03</span>
+            <div className="relative overflow-hidden rounded-[32px] border border-zinc-200 bg-zinc-100 p-3 shadow-[0_30px_80px_-35px_rgba(37,99,235,0.35)] dark:border-white/10 dark:bg-white/[0.03]">
+              <div className="relative aspect-[4/5] overflow-hidden rounded-[24px] bg-zinc-200">
+                <Image
+                  src="/professional-headshot.png"
+                  alt="Deepak Singh - Web Developer"
+                  width={1254}
+                  height={1254}
+                  priority
+                  sizes="(max-width: 1024px) 90vw, 440px"
+                  className="h-full w-full object-cover object-center"
+                />
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-zinc-950/85 via-zinc-950/20 to-transparent px-6 pb-6 pt-20">
+                  <p className="text-xs font-bold uppercase tracking-[0.22em] text-blue-300">
+                    Deepak Singh
+                  </p>
+                  <p className="mt-2 text-xl font-semibold text-white">
+                    Full-stack Web Developer
+                  </p>
+                </div>
               </div>
 
-              <div className="py-12">
-                <div className="mb-5 flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-600 text-2xl text-white">
-                  ✳
+              <div className="grid grid-cols-2 gap-3 px-1 pb-1 pt-3">
+                <div className="rounded-2xl border border-zinc-200 bg-white px-4 py-3 dark:border-white/10 dark:bg-white/[0.04]">
+                  <p className="text-[11px] uppercase tracking-[0.16em] text-zinc-500 dark:text-zinc-400">
+                    Experience
+                  </p>
+                  <p className="mt-1 text-sm font-bold">2+ Years</p>
                 </div>
-
-                <h2 className="text-3xl font-bold tracking-tight">
-                  Ideas into
-                  <span className="block text-blue-600 dark:text-blue-400">
-                    reality.
-                  </span>
-                </h2>
-
-                <p className="mt-4 text-sm leading-7 text-zinc-500 dark:text-zinc-400">
-                  Thoughtful design. Modern technology.
-                  Meaningful business outcomes.
-                </p>
+                <div className="rounded-2xl border border-zinc-200 bg-white px-4 py-3 dark:border-white/10 dark:bg-white/[0.04]">
+                  <p className="text-[11px] uppercase tracking-[0.16em] text-zinc-500 dark:text-zinc-400">
+                    Education
+                  </p>
+                  <p className="mt-1 text-sm font-bold">MCA Graduate</p>
+                </div>
               </div>
-
-              <div className="grid grid-cols-2 gap-3">
-
-                <div className="rounded-2xl bg-white p-4 dark:bg-white/5">
-                  <p className="text-xs text-zinc-500">Approach</p>
-                  <p className="mt-2 text-sm font-semibold">Strategy first</p>
-                </div>
-
-                <div className="rounded-2xl bg-white p-4 dark:bg-white/5">
-                  <p className="text-xs text-zinc-500">Focus</p>
-                  <p className="mt-2 text-sm font-semibold">Growth driven</p>
-                </div>
-
-              </div>
-
             </div>
           </div>
 
